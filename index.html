@@ -1,0 +1,155 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LegalAI - Smart Legal Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">⚖ Legal<span>AI</span></div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#features">Features</a>
+        <a href="#upload">Upload</a>
+        <a href="#about">About</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <h1>AI-Powered Multilingual<br>
+        Legal Document Intelligence</h1>
+
+        <p>
+            Understand legal documents easily.
+            Analyze, summarize, translate and
+            extract important legal information
+            using Artificial Intelligence.
+        </p>
+
+        <a href="#upload" class="btn">Get Started</a>
+    </div>
+</section>
+
+<section class="features" id="features">
+    <h2>Our Features</h2>
+
+    <div class="feature-container">
+        <div class="feature-card">
+            <h3>📄 Document Analysis</h3>
+            <p>Analyze uploaded legal documents.</p>
+        </div>
+
+        <div class="feature-card">
+            <h3>🌐 Multilingual Support</h3>
+            <p>Support multiple Indian languages.</p>
+        </div>
+
+        <div class="feature-card">
+            <h3>📝 Summarization</h3>
+            <p>Generate understandable summaries.</p>
+        </div>
+
+        <div class="feature-card">
+            <h3>⚖ Clause Extraction</h3>
+            <p>Identify important legal clauses.</p>
+        </div>
+
+        <div class="feature-card">
+            <h3>🤖 AI Assistant</h3>
+            <p>Ask questions about legal documents.</p>
+        </div>
+    </div>
+</section>
+
+<section class="upload-section" id="upload">
+
+    <h2>Legal Document Assistant</h2>
+
+    <div class="upload-box">
+
+        <label>Upload Legal Document</label>
+
+        <input type="file" id="document"
+        accept=".pdf,.docx,.txt">
+
+        <p id="fileName">Choose PDF, DOCX or TXT file</p>
+
+        <label>Select Language</label>
+
+        <select id="language">
+            <option value="English">English</option>
+            <option value="Telugu">Telugu</option>
+            <option value="Hindi">Hindi</option>
+            <option value="Tamil">Tamil</option>
+            <option value="Kannada">Kannada</option>
+            <option value="Malayalam">Malayalam</option>
+            <option value="Bengali">Bengali</option>
+            <option value="Marathi">Marathi</option>
+        </select>
+
+        <div class="button-group">
+            <button onclick="processDocument('analyze')">
+                Analyze
+            </button>
+
+            <button onclick="processDocument('summarize')">
+                Summarize
+            </button>
+
+            <button onclick="processDocument('clauses')">
+                Extract Clauses
+            </button>
+
+            <button onclick="processDocument('translate')">
+                Translate
+            </button>
+        </div>
+
+    </div>
+</section>
+
+<section class="assistant-section">
+
+    <h2>Ask Legal AI Assistant</h2>
+
+    <div class="chat-box">
+
+        <textarea id="question"
+        placeholder="Enter your legal question here..."></textarea>
+
+        <button onclick="processDocument('question')">
+            Ask Question
+        </button>
+
+        <div id="result">
+            Your results will appear here.
+        </div>
+
+    </div>
+</section>
+
+<section class="about" id="about">
+    <h2>About LegalAI</h2>
+    <p>
+        LegalAI is an intelligent legal assistance
+        platform designed to simplify legal documents
+        through artificial intelligence and multilingual
+        technology. It helps users understand legal
+        information in their preferred language.
+    </p>
+</section>
+
+<footer>
+    <p>© 2026 LegalAI | AI-Powered Legal Assistance System</p>
+    <p>For informational purposes only. Not a substitute for legal advice.</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
